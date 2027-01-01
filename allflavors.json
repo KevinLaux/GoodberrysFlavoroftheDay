@@ -20,6 +20,10 @@
     "Flavor": "Sweet Cream"
   },
   {
+    "Date": "01012027",
+    "Flavor": "Sweet Cream"
+  },
+  {
     "Date": "01022021",
     "Flavor": "Peppermint"
   },
@@ -38,6 +42,10 @@
   {
     "Date": "01022026",
     "Flavor": "Burgundy Cherry"
+  },
+  {
+    "Date": "01022027",
+    "Flavor": "Gingerbread"
   },
   {
     "Date": "01032021",
@@ -6524,6 +6532,10 @@
     "Flavor": "Peanut Butter"
   },
   {
+    "Date": "12062026",
+    "Flavor": "Peppermint"
+  },
+  {
     "Date": "12072020",
     "Flavor": "Mint Chocolate Chip"
   },
@@ -6538,6 +6550,10 @@
   {
     "Date": "12072025",
     "Flavor": "Mint Chocolate Chip"
+  },
+  {
+    "Date": "12072026",
+    "Flavor": "Salted Caramel"
   },
   {
     "Date": "12082020",
@@ -6556,6 +6572,10 @@
     "Flavor": "S’mores"
   },
   {
+    "Date": "12082026",
+    "Flavor": "Butter Pecan"
+  },
+  {
     "Date": "12092020",
     "Flavor": "Banana Pudding"
   },
@@ -6570,6 +6590,10 @@
   {
     "Date": "12092025",
     "Flavor": "Chocolate Chip Cookie Dough"
+  },
+  {
+    "Date": "12092026",
+    "Flavor": "Pumpkin"
   },
   {
     "Date": "12102020",
@@ -6588,6 +6612,10 @@
     "Flavor": "Pistachio"
   },
   {
+    "Date": "12102026",
+    "Flavor": "Mint Chocolate Chip"
+  },
+  {
     "Date": "12112020",
     "Flavor": "Cake Batter"
   },
@@ -6602,6 +6630,10 @@
   {
     "Date": "12112025",
     "Flavor": "Strawberry"
+  },
+  {
+    "Date": "12112026",
+    "Flavor": "Rum Raisin"
   },
   {
     "Date": "12122020",
@@ -6620,6 +6652,10 @@
     "Flavor": "Peppermint"
   },
   {
+    "Date": "12122026",
+    "Flavor": "Gingerbread"
+  },
+  {
     "Date": "12132020",
     "Flavor": "Rum Raisin"
   },
@@ -6634,6 +6670,10 @@
   {
     "Date": "12132025",
     "Flavor": "Pumpkin"
+  },
+  {
+    "Date": "12132026",
+    "Flavor": "Chai Latte Chocolate Chip"
   },
   {
     "Date": "12142020",
@@ -6652,6 +6692,10 @@
     "Flavor": "Chai Latte Chocolate Chip"
   },
   {
+    "Date": "12142026",
+    "Flavor": "Nutella"
+  },
+  {
     "Date": "12152020",
     "Flavor": "Strawberry"
   },
@@ -6665,6 +6709,10 @@
   },
   {
     "Date": "12152025",
+    "Flavor": "Cinnamon Bun"
+  },
+  {
+    "Date": "12152026",
     "Flavor": "Cinnamon Bun"
   },
   {
@@ -6684,6 +6732,10 @@
     "Flavor": "Peanut Butter"
   },
   {
+    "Date": "12162026",
+    "Flavor": "Chocolate Malt"
+  },
+  {
     "Date": "12172020",
     "Flavor": "Chocolate Chip Cookie Dough"
   },
@@ -6698,6 +6750,10 @@
   {
     "Date": "12172025",
     "Flavor": "Chocolate Malt"
+  },
+  {
+    "Date": "12172026",
+    "Flavor": "Strawberry"
   },
   {
     "Date": "12182020",
@@ -6720,6 +6776,10 @@
     "Flavor": "Nutella"
   },
   {
+    "Date": "12182026",
+    "Flavor": "Tiramisu"
+  },
+  {
     "Date": "12192020",
     "Flavor": "S'mores"
   },
@@ -6738,6 +6798,10 @@
   {
     "Date": "12192025",
     "Flavor": "Eggnog"
+  },
+  {
+    "Date": "12192026",
+    "Flavor": "Peppermint"
   },
   {
     "Date": "12202020",
@@ -6760,6 +6824,10 @@
     "Flavor": "Peppermint"
   },
   {
+    "Date": "12202026",
+    "Flavor": "Eggnog"
+  },
+  {
     "Date": "12212020",
     "Flavor": "Raspberry"
   },
@@ -6780,6 +6848,10 @@
     "Flavor": "Rum Raisin"
   },
   {
+    "Date": "12212026",
+    "Flavor": "Mint Chocolate Chip"
+  },
+  {
     "Date": "12222020",
     "Flavor": "Butter Pecan"
   },
@@ -6794,6 +6866,10 @@
   {
     "Date": "12222025",
     "Flavor": "Pistachio"
+  },
+  {
+    "Date": "12222026",
+    "Flavor": "Gingerbread"
   },
   {
     "Date": "12232020",
@@ -6816,6 +6892,10 @@
     "Flavor": "Cinnamon Chocolate Chip"
   },
   {
+    "Date": "12232026",
+    "Flavor": "Rum Raisin"
+  },
+  {
     "Date": "12242020",
     "Flavor": "Peppermint"
   },
@@ -6836,6 +6916,10 @@
     "Flavor": "Peppermint"
   },
   {
+    "Date": "12242026",
+    "Flavor": "Peppermint"
+  },
+  {
     "Date": "12252020",
     "Flavor": "Unfortunately Goodberry's is Closed Today :("
   },
@@ -6850,6 +6934,10 @@
   {
     "Date": "12252025",
     "Flavor": "CLOSED"
+  },
+  {
+    "Date": "12252026",
+    "Flavor": "Closed Today"
   },
   {
     "Date": "12262020",
@@ -6868,6 +6956,10 @@
     "Flavor": "Mint Chocolate Chip"
   },
   {
+    "Date": "12262026",
+    "Flavor": "Pistachio"
+  },
+  {
     "Date": "12272020",
     "Flavor": "Chocolate Chip Cookie Dough"
   },
@@ -6881,6 +6973,10 @@
   },
   {
     "Date": "12272025",
+    "Flavor": "Chocolate Chip Cookie Dough"
+  },
+  {
+    "Date": "12272026",
     "Flavor": "Chocolate Chip Cookie Dough"
   },
   {
@@ -6900,6 +6996,10 @@
     "Flavor": "Jamocha"
   },
   {
+    "Date": "12282026",
+    "Flavor": "Pumpkin"
+  },
+  {
     "Date": "12292020",
     "Flavor": "Peanut Butter"
   },
@@ -6914,6 +7014,10 @@
   {
     "Date": "12292025",
     "Flavor": "Strawberry"
+  },
+  {
+    "Date": "12292026",
+    "Flavor": "Jamocha"
   },
   {
     "Date": "12302020",
@@ -6932,6 +7036,10 @@
     "Flavor": "Peppermint"
   },
   {
+    "Date": "12302026",
+    "Flavor": "Burgundy Cherry"
+  },
+  {
     "Date": "12312020",
     "Flavor": "Eggnog"
   },
@@ -6945,6 +7053,10 @@
   },
   {
     "Date": "12312025",
+    "Flavor": "Eggnog"
+  },
+  {
+    "Date": "12312026",
     "Flavor": "Eggnog"
   }
 ]
